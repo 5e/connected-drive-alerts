@@ -3,6 +3,9 @@ Do you forget to close your windows in your car like me? This tool sends alerts 
 
 Uses the [bimmer_connected](https://github.com/bimmerconnected/bimmer_connected) library to query ConnectedDrive
 
+> [!WARNING]
+> Due to BMW blocking API requests from third parties, this tool no longer works.
+
 <p float="left">
 <img src="https://i.imgur.com/qSwWL5V.png" width="500"/>
 <img src="https://i.imgur.com/3dqwj4u.jpeg" width="500"/>
